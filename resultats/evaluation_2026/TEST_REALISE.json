@@ -1,0 +1,35 @@
+{
+  "evaluation_terminee_utc": "2026-11-26T17:43:11.270116+00:00",
+  "protocole": "RETARDS_AERIENS_DEVELOPPEMENT_2024_2025_TEST_2026",
+  "mois": [
+    "2026_01",
+    "2026_02",
+    "2026_03",
+    "2026_04",
+    "2026_05",
+    "2026_06",
+    "2026_07",
+    "2026_08"
+  ],
+  "modele_fixe": "CatBoost_interactions",
+  "score": {
+    "effectif": 955821,
+    "prevalence": 0.2535924613499808,
+    "PR_AUC": 0.4281065389278891,
+    "ROC_AUC": 0.6910046237220852,
+    "Brier": 0.17973356246623715,
+    "precision": 0.34139031726903935,
+    "rappel": 0.7655504168918557,
+    "F1": 0.4722050452073584,
+    "alertes": 543545,
+    "taux_alertes": 0.5686681920568809,
+    "vrais_positifs": 185561,
+    "faux_positifs": 357984,
+    "faux_negatifs": 56828,
+    "vrais_negatifs": 355448,
+    "cout_FP1_FN3": 528468,
+    "cout_FP1_FN5": 642124
+  },
+  "verrou_sha256": "4673ed5628da36092d89bffb01ea3f4b1bd957148106e8ba6b1529b2d62e7b5c",
+  "note": "Les donnees de 2026 ne sont pas utilisees dans la phase de developpement. Ne pas reoptimiser sur les resultats du test."
+}

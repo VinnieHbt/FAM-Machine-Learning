@@ -208,10 +208,11 @@ Le script `Audit_BDD.py` contrôle les 32 fichiers mensuels sans les modifier (d
 # 8. Project Structure
 
 ```
-Projet_ML_avions/
+FAM-Machine-Learning/
 ├── README.md                       # Ce fichier
 ├── requirements.txt                # Bibliothèques Python nécessaires
 ├── .gitattributes                  # Empêche Git de modifier les fichiers (contrôle SHA256)
+├── .gitignore                      # Fichiers temporaires à ne pas envoyer
 ├── preparation_BDD.py              # Construction de la base : vols BTS + prévisions météo GFS
 ├── Audit_BDD.py                    # Contrôle qualité de la base (ne modifie rien)
 ├── Modele_retards_aeriens.ipynb    # Notebook principal : modèles, validation, test 2026
@@ -227,7 +228,7 @@ Projet_ML_avions/
 │   │   └── figures/
 │   └── evaluation_2026/            # Résultats du test final (janvier – août 2026)
 │       └── figures/
-└── docs/                           # Rapport (résultats et limites), présentation, guide d'exécution
+└── compléments/                    # Rapport (résultats et limites) et présentation en PDF
 ```
 
 Le dossier `audit_qualite_base/` est créé au lancement de `Audit_BDD.py`.
@@ -239,8 +240,8 @@ Le dossier `audit_qualite_base/` est créé au lancement de `Audit_BDD.py`.
 Python 3.11 ou plus récent. Dans un terminal ouvert à la racine du projet :
 
 ```bash
-git clone <URL_DU_DEPOT>
-cd Projet_ML_avions
+git clone https://github.com/VinnieHbt/FAM-Machine-Learning.git
+cd FAM-Machine-Learning
 python -m pip install -r requirements.txt
 ```
 
@@ -332,4 +333,4 @@ Avec le seuil F1, le modèle détecte 185 561 retards sur 242 389 et déclenche 
 
 **Pistes d'amélioration :** recalibrer chaque mois, ajouter la rotation des avions (vols déjà effectués par l'appareil, temps d'escale), prédire aussi les annulations et déroutements.
 
-Le détail est dans le rapport `docs/Explications_projet_resultats_et_limites.pdf`.
+Le détail est dans le rapport [Explications projet, résultats et limites](<compléments/Explications projet, résultats et limites.pdf>) et dans la [présentation](<compléments/Presentation_retards_aeriens.pdf>).

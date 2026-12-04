@@ -1,0 +1,3 @@
+# Le notebook vérifie les empreintes SHA256 des données et des résultats.
+# Git ne doit donc modifier aucun fichier (pas de conversion des fins de ligne).
+* -text

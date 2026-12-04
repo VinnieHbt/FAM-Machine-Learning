@@ -1,0 +1,14 @@
+numpy
+pandas
+pyarrow
+requests
+duckdb
+airportsdata
+scikit-learn
+xgboost
+lightgbm
+catboost
+optuna
+joblib
+matplotlib
+ipykernel
