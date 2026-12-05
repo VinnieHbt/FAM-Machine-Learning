@@ -7,7 +7,7 @@ Outil de priorisation du risque de retard, construit sur 3,9 millions de vols op
 # 1. Project Information
 
 - **Project Title:** Prédiction des retards aériens à J-1
-- **Group Name:** VMCD
+- **Group Name:** VMCDL
 - **Group Members:**
   - Student 1 – Vincent Habert
   - Student 2 – Deborah Duchange
@@ -16,7 +16,7 @@ Outil de priorisation du risque de retard, construit sur 3,9 millions de vols op
   - Student 5 – Luc Xia
 - **Course:** Introduction to Machine Learning – AI in Finance, Université Paris 1 Panthéon-Sorbonne (2026-2027)
 - **Instructors:** Nicolas de Roux & Mohamed El Fakir
-- **Submission Date:** 04/12/2026
+- **Submission Date:** 05/12/2026
 
 ---
 
