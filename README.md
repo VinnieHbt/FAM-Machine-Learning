@@ -16,7 +16,7 @@ Outil de priorisation du risque de retard, construit sur 3,9 millions de vols op
   - Student 5 – Luc Xia
 - **Course:** Introduction to Machine Learning – AI in Finance, Université Paris 1 Panthéon-Sorbonne (2026-2027)
 - **Instructors:** Nicolas de Roux & Mohamed El Fakir
-- **Submission Date:** 05/12/2026
+- **Submission Date:** 06/12/2026
 
 ---
 
